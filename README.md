@@ -162,21 +162,3 @@ Planned improvements include:
 * More AI learning tools
 * Mobile application
 
----
-
-# 👨‍💻 Author
-
-**Pranshu Chauhan**
-
-Full Stack Developer
-MERN Stack | AI Projects | Web Applications
-
----
-
-# ⭐ Support
-
-If you like this project, please consider **starring the repository** and sharing it.
-
-⭐ Star the project
-🍴 Fork the repository
-🚀 Build something amazing with it
